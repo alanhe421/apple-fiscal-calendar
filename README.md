@@ -1,6 +1,12 @@
-# Apple Fiscal Calendar · 苹果财务日历
+# Apple Fiscal Calendar
 
-选择一种语言，复制地址到日历应用的「添加订阅日历」。只在预计打款日显示一个全天事件，详情列出该笔款项对应的销售起止日期（含首尾）。日历不设置通知。订阅随文件更新。
+**English** · [简体中文](README.zh-CN.md)
+
+Track estimated App Store payouts. Each payout appears as a single all-day event with the first and last dates of the sales period it covers. The calendar includes no alerts.
+
+## Subscribe
+
+Copy the URL for your preferred language into your calendar app’s subscription field to receive updates.
 
 | Language | Subscription URL |
 |---|---|
@@ -9,8 +15,8 @@
 
 For Google Calendar, choose **From URL** and replace `webcal://` with `https://`.
 
-## 数据与维护
+## Data and maintenance
 
-覆盖 FY2026 和 FY2027。日期取自 [RevenueCat 逐月表](https://www.revenuecat.com/blog/growth/apple-fiscal-calendar-year-payment-dates)。打款日为预估日期。
+The calendar covers fiscal years 2026 and 2027. Estimated payout dates and sales periods come from [RevenueCat’s payout tables](https://www.revenuecat.com/blog/growth/apple-fiscal-calendar-year-payment-dates).
 
-更新时对照表中的 Payday 和 Sales period 修改 periods.csv，更新 revision 并运行 `python3 generate.py`，同时提交两份订阅文件。
+To update an entry, copy its **Payday** and **Sales period** into `periods.csv`, update its `revision` timestamp, and run `python3 generate.py`. Commit the CSV and both generated calendar files together.
