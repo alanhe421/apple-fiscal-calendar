@@ -1,0 +1,21 @@
+name: Annual fiscal calendar review
+on:
+  schedule:
+    - cron: '0 9 1 9 *'
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          year=$(( $(date -u +%Y) + 1 ))
+          title="核对并补充 FY$year 官方财务月份"
+          count=$(gh issue list --state all --search "$title in:title" --json title --jq 'length')
+          if [ "$count" = 0 ]; then
+            gh issue create --title "$title" --body "请在 App Store Connect 核对逐月日期，更新 periods.csv 并重新生成两种语言的订阅。"
+          fi
