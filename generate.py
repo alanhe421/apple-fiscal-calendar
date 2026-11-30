@@ -24,10 +24,10 @@ for lang, name in [("en", "App Store Payouts"), ("zh-CN", "App Store 打款日�
             raise ValueError(row)
         if lang == "en":
             title = "App Store estimated payout"
-            details = f"Sales period: {start} to {end} (inclusive)."
+            details = f"Sales (inclusive): {start} to {end}"
         else:
             title = "App Store 预计打款"
-            details = f"销售区间：{start} 至 {end}（含首尾）。"
+            details = f"销售区间：{start} 至 {end}"
         lines.extend(["BEGIN:VEVENT", f"UID:{fy}-{month}-{lang}@apple-fiscal-calendar.alanhe421",
                       f"DTSTAMP:{row['revision']}", "SEQUENCE:1", f"DTSTART;VALUE=DATE:{payday:%Y%m%d}",
                       f"DTEND;VALUE=DATE:{payday + timedelta(days=1):%Y%m%d}",
