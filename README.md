@@ -4,8 +4,8 @@
 
 | Language | Subscription URL |
 |---|---|
-| 简体中文 | `webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/HEAD/zh-CN.ics` |
-| English | `webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/HEAD/en.ics` |
+| 简体中文 | `webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/zh-CN.ics` |
+| English | `webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/en.ics` |
 
 For Google Calendar, choose **From URL** and replace `webcal://` with `https://`.
 
