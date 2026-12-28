@@ -2,27 +2,54 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-Track estimated App Store payouts. Each payout appears as a single all-day event with the first and last dates of the sales period it covers. The calendar includes no alerts.
+Track estimated App Store and Google Play payouts. Each payout appears as a single all-day event with the first and last dates of the sales period it covers.
 
 ## Subscribe
 
-Copy the URL for your preferred language into your calendar app’s subscription field to receive updates.
+App Store and Google Play are separate calendars; subscribe to either or both. Copy the URL for your calendar app. Both URL styles point to the same file; only the prefix differs.
 
-| Language | Subscription URL |
-|---|---|
-| 简体中文 | `webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/zh-CN.ics` |
-| English | `webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/en.ics` |
+### Apple Calendar (iPhone, iPad, Mac)
 
-### Google Play
+Use the `webcal://` URL. Opening it in Safari brings up the subscription prompt; you can also paste it when adding a subscription calendar in the Calendar app.
 
-Google Play settles by calendar month (1st to month end) and pays out around the 15th of the following month; if the 15th falls on a weekend or a US Federal Reserve bank holiday, the payout moves to the next business day. These calendars are separate from the App Store ones.
+App Store
 
-| Language | Subscription URL |
-|---|---|
-| 简体中文 | `webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/google-play.zh-CN.ics` |
-| English | `webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/google-play.en.ics` |
+```
+webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/en.ics
+```
 
-For Google Calendar, choose **From URL** and replace `webcal://` with `https://`.
+Google Play
+
+```
+webcal://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/google-play.en.ics
+```
+
+### Google Calendar
+
+Use the `https://` URL. In Google Calendar on a computer, click **+** next to **Other calendars**, choose **From URL**, paste the URL, and click **Add calendar**.
+
+App Store
+
+```
+https://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/en.ics
+```
+
+Google Play
+
+```
+https://raw.githubusercontent.com/alanhe421/apple-fiscal-calendar/main/google-play.en.ics
+```
+
+### Display and refresh
+
+The calendars include no alerts. How soon an update shows up depends on how often your calendar app refreshes subscriptions.
+
+## What is included
+
+- **App Store**: estimated payout dates by Apple fiscal month.
+- **Google Play**: settles by calendar month (1st to month end) and pays out around the 15th of the following month; if the 15th falls on a weekend or a US Federal Reserve bank holiday, the payout moves to the next business day.
+
+All payout dates are estimates; actual arrival depends on your bank.
 
 ## Data and maintenance
 
